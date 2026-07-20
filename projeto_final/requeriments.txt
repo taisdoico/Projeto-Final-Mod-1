@@ -1,0 +1,4 @@
+pandas
+matplotlib
+gdown
+mysql-connector-python

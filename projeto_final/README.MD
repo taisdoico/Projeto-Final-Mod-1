@@ -1,8 +1,9 @@
 
-**#Projeto  Transparência **
+# Projeto  Transparência 
 
-·
-**##1. Objetivo Do Projeto:**
+
+
+**## 1.  Objetivo Do Projeto:**
 
 ### Neste projeto tem o objetivo de construir
 
@@ -11,8 +12,8 @@ analisar dados de viagens do governo. O processo transforma dados brutos em
 informações estruturada, permitindo responder perguntas de negócios por meio de
 consultas e visualizações.
 
-·
-**##2.  O Problema Que Ele Resolve:**
+
+**## 2.  O Problema Que Ele Resolve:**
 
 ### Os dados originais estavam
 
@@ -21,26 +22,25 @@ resolver esse problema organizando os dados em camadas, realizando a limpeza,
 transformação e armazenamento das informações , permitindo análises mais
 confiáveis e claras sobre as despesas com viagens.
 
-·
-**##3.  As Tecnologias Utilizadas:**
+**## 3.  As Tecnologias Utilizadas:**
 
--PYTHON
+- PYTHON
 
--MySQL
+- MySQL
 
--MySQL WORKBENCH
+- MySQL WORKBENCH
 
--PANDAS
+- PANDAS
 
--MATPLOTLIB
+- MATPLOTLIB
 
--JUPYTER NOTEBOOL
+- JUPYTER NOTEBOOL
 
--GIT
+- GIT
 
--GITHB
+- GITHB
 
-## **##4.  Estrutura Do Projeto:**
+## **## 4.  Estrutura Do Projeto:**
 
 ![]()
 
@@ -68,34 +68,35 @@ Gold
 **-.gitignore – **define os arquivos ignorados pelo Git
 
 
-**##5. Como Executar:**
+**## 5.  Como Executar:**
 
--Faça o download deste repositório.
+- Faça o download deste repositório.
 
--Instale as bibliotecas listadas no arquivo rewueriments.txt.
+- Instale as bibliotecas listadas no arquivo rewueriments.txt.
 
--Configure o arquivo .env com as informações de acesso ao banco de dados
-MySQL.
+- Configure o arquivo .env com as informações de acesso ao banco de dados
+  MySQL.
 
--Coloque o arquivo CSV na pasta data.
+- Coloque o arquivo CSV na pasta data.
 
--Execute o script 0_criar_banco.sql para criar o banco de dados e as
-tabelas.
+- Execute o script 0_criar_banco.sql para criar o banco de dados e as
+  tabelas.
 
--Execute o script 1_extrair.py para carregar os dados na camada Raw.
+- Execute o script 1_extrair.py para carregar os dados na camada Raw.
 
--Execute o script 2_transformar.py para realizar a limpeza e transformação
-dos dados para a camada Silver.
+- Execute o script 2_transformar.py para realizar a limpeza e transformação
+  dos dados para a camada Silver.
 
--Abre o arquivo 3_analise.ipynb.
+- Abre o arquivo 3_analise.ipynb.
 
--Execute todas as células do notebook para visualizar as consultas,
-análise e gráficos da camada Gold.
-
-**##6. Perguntas De Negócios:**
+- Execute todas as células do notebook para visualizar as consultas,
+  análise e gráficos da camada Gold.
 
 
-**##7. Insigts Obtidos:**
+**## 6.  Perguntas De Negócios:**
+
+
+**## 7. Insigts Obtidos:**
 
 A análise dos dados permitiu
 identificar padrões relacionados às despesas com viagens oficiais do governo. A
@@ -117,7 +118,7 @@ informações mais claras e intuitivas. Assim foi possível compreender como ess
 técnicas tecnológicas podem apoiar a geração de informações confiáveis para
 futuras tomadas de decisões.
 
-**##8. Conclusão:**
+**## 8.  Conclusão:**
 
 Esse projeto me deu a oportunidade de uma experiência incrível de  colocar em prática todo o estudo durante o
 curso, desde a extração até a construção de análises. Ao longo desse projeto

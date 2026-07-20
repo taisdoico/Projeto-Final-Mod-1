@@ -11,3 +11,8 @@ __pycache__/
 .venv/
 venv/
 .ipynb_checkpoints/
+
+# Dados do projeto
+data/
+*.zip
+*.csv

@@ -6,7 +6,7 @@ DROP DATABASE IF EXISTS transparencia;
 
 CREATE DATABASE transparencia
 CHARACTER SET utf8mb4
-COLLATE utf8mb4_unicode_ci;
+COLLATE utf8mb4_general_ci;
 
 USE transparencia;
 
@@ -33,7 +33,7 @@ CREATE TABLE raw_viagem (
     valor_passagens                  VARCHAR(20),
     valor_devolucao                  VARCHAR(20),
     valor_outros_gastos              VARCHAR(20)
-);
+) ENGINE=InnoDB ROW_FORMAT=DYNAMIC;
 
 -- Tabela: raw_trecho
 CREATE TABLE raw_trecho (
@@ -51,7 +51,7 @@ CREATE TABLE raw_trecho (
     meio_transporte                  VARCHAR(100),
     numero_diarias                   VARCHAR(20),
     missao                           VARCHAR(255)
-);
+) ENGINE=InnoDB;
 
 -- Tabela: raw_passagem
 CREATE TABLE raw_passagem (
@@ -74,7 +74,7 @@ CREATE TABLE raw_passagem (
     taxa_servico                     VARCHAR(20),
     data_emissao_compra              VARCHAR(20),
     hora_emissao_compra              VARCHAR(20)
-);
+) ENGINE=InnoDB;
 
 -- Tabela: raw_pagamento
 CREATE TABLE raw_pagamento (
@@ -88,7 +88,7 @@ CREATE TABLE raw_pagamento (
     nome_da_unidade_gestora_pagadora VARCHAR(255),
     tipo_de_pagamento                VARCHAR(100),
     valor                            VARCHAR(20)
-);
+) ENGINE=InnoDB;
 
 -- Tabela: silver_viagem
 CREATE TABLE silver_viagem (
@@ -113,7 +113,7 @@ CREATE TABLE silver_viagem (
     
     CONSTRAINT pk_silver_viagem PRIMARY KEY (id_viagem),
     CONSTRAINT chk_valor_diarias_positivo CHECK (valor_diarias >= 0) -- Constraint 2: CHECK
-);
+) ENGINE=InnoDB ROW_FORMAT=DYNAMIC;
 
 -- Tabela: silver_passagem
 CREATE TABLE silver_passagem (
@@ -140,7 +140,7 @@ CREATE TABLE silver_passagem (
     CONSTRAINT fk_passagem_viagem FOREIGN KEY (id_viagem) REFERENCES silver_viagem(id_viagem),
     CONSTRAINT chk_valor_passagem_positivo CHECK (valor_passagem >= 0), -- Constraint 1: CHECK
     CONSTRAINT chk_taxa_servico_positivo CHECK (taxa_servico >= 0)      -- Constraint 2: CHECK
-);
+) ENGINE=InnoDB;
 
 -- Tabela: silver_pagamento
 CREATE TABLE silver_pagamento (
@@ -155,7 +155,7 @@ CREATE TABLE silver_pagamento (
     CONSTRAINT pk_silver_pagamento PRIMARY KEY (id_pagamento),
     CONSTRAINT fk_pagamento_viagem FOREIGN KEY (id_viagem) REFERENCES silver_viagem(id_viagem),
     CONSTRAINT chk_valor_pagamento_positivo CHECK (valor >= 0) -- Constraint 1: CHECK
-);
+) ENGINE=InnoDB;
 
 -- Tabela: silver_trecho
 CREATE TABLE silver_trecho (
@@ -175,7 +175,7 @@ CREATE TABLE silver_trecho (
     CONSTRAINT fk_trecho_viagem FOREIGN KEY (id_viagem) REFERENCES silver_viagem(id_viagem),
     CONSTRAINT chk_numero_diarias_positivo CHECK (numero_diarias >= 0), -- Constraint 1: CHECK
     CONSTRAINT uq_id_viagem_sequencia UNIQUE (id_viagem, sequencia_trecho) -- Constraint 2: UNIQUE
-);
+) ENGINE=InnoDB;
 
 
 

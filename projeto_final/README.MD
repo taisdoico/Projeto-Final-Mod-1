@@ -9,6 +9,7 @@ analisar dados de viagens do governo. O processo transforma dados brutos em
 informações estruturada, permitindo responder perguntas de negócios por meio de
 consultas e visualizações.
 
+
 **## 2.  O Problema Que Ele Resolve:**
 
 ### Os dados originais estavam
@@ -17,6 +18,7 @@ distribuídos em arquivos CSV e não estavam preparados para análise. O projeto
 resolver esse problema organizando os dados em camadas, realizando a limpeza,
 transformação e armazenamento das informações , permitindo análises mais
 confiáveis e claras sobre as despesas com viagens.
+
 
 **## 3.  As Tecnologias Utilizadas:**
 
@@ -29,18 +31,23 @@ confiáveis e claras sobre as despesas com viagens.
 - GIT
 - GITHUB
 
+
+
 ## **## 4.  Estrutura Do Projeto:**
 
-![]()
+## 4. 1Camada Gold
 
-**-gold_views.sql – ** reúne consultas, views e vislualizações utilizadas na camada
+A camada Gold reúne tabelas e views voltadas para análises de negócio, organizando informações agregadas a partir da camada Silver. Essas estruturas facilitam a geração de indicadores, consultas e visualizações, permitindo responder às principais perguntas de negócio do projeto de forma clara e organizada.
+
+![img]()**-gold_views.sql – ** reúne consultas, views e vislualizações utilizadas na camada
+
 Gold
 
 **-README.md - ** documentação do projeto, insights e conclusões.
 
 **-requirements.txt – ** lista as bibliotecas usadas e necessárias para executar.
 
-**-data – ** pasta utilizada para armazenar os arquivos de dados utilizados pelo pipeline. Essa pasta é ignorada pelo Git (.gitignore) 
+**-data – ** pasta utilizada para armazenar os arquivos de dados utilizados pelo pipeline. Essa pasta é ignorada pelo Git (.gitignore)
 
 **-0_criar_banco.sql – ** cria o banco de dados, tabelas das camadas Raw e Silver
 
@@ -84,7 +91,8 @@ Os 5 órgãos com maior custo total?
 * Qual o meio de transporte mais usado nos trechos?
 * Qual UF de destino aparece em mais trechos?
 * Qual órgão pagou mais no total?
-* 
+
+
 
 **## 7. Insigts Obtidos:**
 
@@ -107,6 +115,7 @@ a identificação  e diferenças entre os dados analisados, tornando as
 informações mais claras e intuitivas. Assim foi possível compreender como essas
 técnicas tecnológicas podem apoiar a geração de informações confiáveis para
 futuras tomadas de decisões.
+
 
 **## 8.  Conclusão:**
 
